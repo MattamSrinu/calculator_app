@@ -1,62 +1,99 @@
 *{
     margin: 0;
     padding: 0;
-    font-family: "poppins", sans-serif;
-    box-sizing:border-box;
+    font-family: "poppins" , sans-serif;
+    box-sizing: border-box;
 }
 
 .container{
-    width: 100%;
+    width: 100vw;
     height: 100vh;
-    background: rgb(252, 152, 14);
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    background-image: url(./bg-image.png);
+    background-position: center;
+    background-size:cover;
+    padding: 0 8%;
+    position: relative;
 }
-
-.calculator{
-    background: #245fb3;
-    padding: 20px;
-    border-radius: 10px;
-    border:#0dffdb solid 4px;
-    box-shadow: 20px 20px 20px rgba(53, 45, 45, 0.522), 20px 20px 20px rgba(0,0,0,0.2);
-}
-.calculator form input{
-    border: solid 1.5px;
-    outline: 0;
-    width: 60px;
-    height:60px;
-    border-radius: 10px;
-    box-shadow: -8px -9px 20px rgba(255, 255, 255, 0.085), 5px 5px 15px rgba(0, 0, 0, 0.189);
-    background: transparent;
-    font-size: 20px;
-    color: #bec500;
+.logo{
+    width: 120px;
+    padding: 20px 0;
     cursor: pointer;
-    margin: 10px;
 }
-form .display{
+.content{
+    top: 40%;
+    position: absolute;
+    transform: translateY(-50%);
+    color: #ffffff;
+    margin: 60px;
+}
+.content h1{
+    font-size: 64px;
+    font-weight: 600;
+}
+.content h1 span{
+    color: #ff3753;
+}
+.content button{
+    background: transparent;
+    border: 2px solid #fff;
+    outline: none;
+    padding: 12px 25px;
+    color: #fff;
+}
+.time{
     display: flex;
-    justify-content: flex-end;
-    margin: 20px 0;
-    border: solid 4px;
-    border-radius: 10px;
-    background: rgba(0, 0, 0, 0.611);
 }
-form .display input{
-    text-align: right;
-    flex: 1;
-    font-size: 45px;
-    box-shadow: none;
-    color: rgb(248, 248, 248);
-    border:0;
+.time div p{
+    font-size: 60px;
+    margin-bottom: -14px;
 }
-form input.equal{
-    width: 145px;
+
+.name{
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  font-size: 80px;
+  font-weight: 1200;
+  letter-spacing: 2px;
+}
+.name.shimmer{
+  color: transparent;
+  background: linear-gradient(90deg, #05b30a 10%, #f0eeee 80%, #bf3604 10%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: shimmer 5s linear infinite;
+}
+@keyframes shimmer{
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.dots-loader {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin-top: 250px;
+  margin-left: 500px;
+}
+.dots-loader span {
+  width: 50px;
+  height: 50px;
+  background: #010101;
+  border:2px solid;
+  border-radius: 50%;
+  animation: bounce 0.4s infinite alternate;
+}
+.dots-loader span:nth-child(2) { animation-delay: 0.5s; }
+.dots-loader span:nth-child(3) { animation-delay: 0.40; }
+.dots-loader span:nth-child(4) { animation-delay: 0.30s; }
+.dots-loader span:nth-child(5) { animation-delay: 0.20s; }
+.dots-loader span:nth-child(6) { animation-delay: 0.1s; }
+
+@keyframes bounce {
+  from { transform: translateY(0); opacity: 0.0; }
+  to   { transform: translateY(-15px); opacity: 0.5; }
 }
 
 
-form input.operator{
-    color: #0ff2fa;
-    border: solid 1px;
 
-}
